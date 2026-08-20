@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group 3</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #060a06;
+            font-family: 'Share Tech Mono', monospace;
+            color: #00ff41;
+        }
+
+        /* 1. Top Bar */
+        .titlebar {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 24px;
+            border-bottom: 1px solid #00ff41;
+            font-size: 0.9rem;
+            background: #0a0a0a;
+        }
+
+        .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #00ff41;
+        }
+
+        /* 2. Content */
+        .content {
+            padding: 40px;
+            text-shadow: 0 0 6px rgba(0, 255, 65, 0.6);
+        }
+
+        h1 {
+            font-family: 'VT323', monospace;
+            font-size: 3.5rem;
+            letter-spacing: 3px;
+            margin-bottom: 8px;
+        }
+
+        .greeting {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+        .instructor {
+            color: #7fffb0;
+            font-size: 1.1rem;
+            margin-bottom: 24px;
+        }
+
+        .members-label {
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        li {
+            padding: 6px 0;
+            font-size: 1.1rem;
+            color: #7fffb0;
+        }
+
+        li::before {
+            content: "→ ";
+            color: #00ff41;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div class="titlebar">
+        <span class="dot"></span>
+        <span>activity1@webdev:~</span>
+    </div>
+
+    <!-- Content Area -->
+    <div class="content">
+        <h1>GROUP 3</h1>
+        <p class="greeting">Hello, Real World!</p>
+        <p class="instructor">Instructor: Sir Jed Malveda</p>
+
+        <p class="members-label">Members:</p>
+        <ul>
+            <li>Austria, Norwin L.</li>
+            <li>Bati, Daisuke Reggie C.</li>
+            <li>Caraig, Kurt John P.</li>
+        </ul>
+    </div>
+
+</body>
+
+</html>
